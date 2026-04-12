@@ -5,7 +5,7 @@ Scan any website for AI agent readiness.
 ## Quick Start
 
 ```bash
-npx agentgrade https://example.com
+npx agentgrade-cli https://example.com
 ```
 
 No install needed. Runs directly with `npx`.
@@ -31,13 +31,13 @@ No install needed. Runs directly with `npx`.
 Scan a site:
 
 ```bash
-npx agentgrade https://example.com
+npx agentgrade-cli https://example.com
 ```
 
 Get raw JSON output:
 
 ```bash
-npx agentgrade https://example.com --json
+npx agentgrade-cli https://example.com --json
 ```
 
 ## Output
@@ -53,10 +53,6 @@ The CLI displays:
 ## How It Works
 
 The CLI calls the [agentgrade.com](https://agentgrade.com) API, which runs 80+ checks against the target site. Results are displayed in the terminal with the same scoring used on the web scanner.
-
-## Environment Variables
-
-- `AGENTGRADE_API` -- override the API base URL (default: `https://agentgrade.com`)
 
 ## Links
 

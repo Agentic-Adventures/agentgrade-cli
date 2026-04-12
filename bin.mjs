@@ -4,20 +4,20 @@
  * agentgrade CLI — scan any site for agent capabilities and payment protocols
  *
  * Usage:
- *   npx agentgrade <url>
- *   npx agentgrade <url> --json
+ *   npx agentgrade-cli <url>
+ *   npx agentgrade-cli <url> --json
  */
 
 const BOLD = '\x1b[1m', DIM = '\x1b[2m', GREEN = '\x1b[32m', YELLOW = '\x1b[33m', CYAN = '\x1b[36m', RED = '\x1b[31m', RESET = '\x1b[0m';
-const API = process.env.AGENTGRADE_API || 'https://agentgrade.com';
+const API = 'https://agentgrade.com';
 
 const args = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const flags = new Set(process.argv.slice(2).filter(a => a.startsWith('--')));
 
 if (args.length === 0) {
   console.log(`\n${BOLD}agentgrade${RESET} — scan any site for agent capabilities\n`);
-  console.log(`Usage:  npx agentgrade <url>`);
-  console.log(`        npx agentgrade <url> --json\n`);
+  console.log(`Usage:  npx agentgrade-cli <url>`);
+  console.log(`        npx agentgrade-cli <url> --json\n`);
   console.log(`Options:`);
   console.log(`  --json    Output raw JSON from the API\n`);
   console.log(`Web scanner: ${CYAN}https://agentgrade.com${RESET}\n`);
