@@ -1,0 +1,30 @@
+{
+  "name": "agentgrade-cli",
+  "version": "2.0.0",
+  "description": "Scan any website for AI agent readiness — payment protocols, MCP, plugins, llms.txt, and more",
+  "type": "module",
+  "bin": {
+    "agentgrade-cli": "./bin.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "scanner",
+    "x402",
+    "mcp",
+    "llms-txt",
+    "payment",
+    "402"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentic-adventures/agentgrade-cli"
+  },
+  "homepage": "https://agentgrade.com",
+  "author": "Agentic Adventures"
+}
