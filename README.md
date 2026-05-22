@@ -1,5 +1,7 @@
 # agentgrade
 
+[![AgentGrade score for agentgrade.com](https://agentgrade.com/api/badge?url=https://agentgrade.com)](https://agentgrade.com/s/agentgrade.com)
+
 Scan any website for AI agent readiness.
 
 ## Quick Start
